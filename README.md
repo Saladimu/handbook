@@ -1,30 +1,18 @@
 # Handbook
 
-A centralized, Markdown-only knowledge repository for user guides, administration, development, deployment, troubleshooting, and operational standards.
+Centralized knowledge repository for Home Server documentation, deployment guides, administration procedures, troubleshooting, and technical references.
 
-## Documentation Index
+## Documentation Structure
 
-| Section | Description |
-|---|---|
-| [Getting Started](getting-started/README.md) | Orientation and documentation conventions |
-| [User Guides](user-guides/README.md) | Guides for end users |
-| [Admin Guides](admin-guides/README.md) | Administration and operational procedures |
-| [Developer Guides](developer-guides/README.md) | Development workflows and contribution guidance |
-| [Deployment](deployment/README.md) | Installation, configuration, and release procedures |
-| [Troubleshooting](troubleshooting/README.md) | Known issues, diagnostics, and resolutions |
-| [FAQ](faq/README.md) | Frequently asked questions |
-| [Technical Reference](technical-reference/README.md) | Architecture, integrations, and technical references |
-| [Standards](standards/README.md) | Documentation and engineering standards |
-| [Templates](templates/README.md) | Reusable Markdown templates |
+- [Getting Started](getting-started/README.md) — Hardware specifications, operating system overview, and setup foundations.
+- [Deployment](deployment/README.md) — Cloudflare Tunnel, Docker stacks, File Browser, Glance, DeepSeek Harness, and Telegram bot setup.
+- [Admin Guides](admin-guides/README.md) — USB mounting, database maintenance, backups, Bluetooth OBEX, and dashboard specifications.
+- [Developer Guides](developer-guides/README.md) — GitHub MCP server setup, OpenHands configuration, and Git workflow.
+- [Troubleshooting](troubleshooting/README.md) — Common issues, root causes, and fixes.
+- [Technical Reference](technical-reference/README.md) — Architecture, service/port matrix, network notes, and stack references.
 
-## Repository Principles
+## Security
 
-- Documentation is written in Markdown (`.md`) only.
-- Keep content practical, clear, and easy to maintain.
-- Prefer task-oriented instructions with prerequisites and expected outcomes.
-- Link related documents rather than duplicating content.
-- Include dates or version context when procedures are version-specific.
+Sensitive values (tokens, tunnel IDs, credentials, and SSH keys) must be represented by placeholders such as `<YOUR_TUNNEL_ID>`, `<YOUR_TELEGRAM_TOKEN>`, `<YOUR_GITHUB_PAT>`, and `<YOUR_DSH_TOKEN>`.
 
-## Language
-
-English is the default documentation language. A document may include an Indonesian version when needed.
+Store real secrets in a password manager or protected environment files such as `.env` files excluded by `.gitignore`. Never commit credentials, private keys, or access tokens.
